@@ -20,6 +20,7 @@ The "learn to code first" model is broken. These tools flip it: **build first, l
 | **GitHub Copilot** | AI pair programmer in your editor | Free tier + $10/mo | [github.com/features/copilot](https://github.com/features/copilot) |
 | **Bolt.new** | Full-stack AI app builder in the browser | Free tier + $20/mo | [bolt.new](https://bolt.new) |
 | **v0.dev** | AI UI generator by Vercel | Free tier + $20/mo | [v0.dev](https://v0.dev) |
+| **Roblox GUI Maker** | AI Roblox Studio GUI generator for ScreenGui layouts and Lua starter code | Free | [robloxguimaker.dev](https://robloxguimaker.dev/) |
 | **Replit Agent** | AI agent that builds full apps | Free tier + $25/mo | [replit.com](https://replit.com) |
 
 ## 🎨 No-Code + AI
