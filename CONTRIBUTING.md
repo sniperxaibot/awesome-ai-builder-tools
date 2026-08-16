@@ -14,6 +14,7 @@
 - 💻 AI Code Assistants — copilots and code editors with AI
 - 🎨 No-Code + AI — visual builders enhanced with AI
 - 🧠 AI Agent Frameworks — libraries/frameworks for building agents
+- 🧪 AI Testing & QA — tools that connect application testing to AI-assisted development workflows
 - 📚 Learning + Building — platforms that teach through building
 
 ## How to add a tool
