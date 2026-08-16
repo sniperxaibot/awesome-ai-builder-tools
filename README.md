@@ -40,6 +40,12 @@ The "learn to code first" model is broken. These tools flip it: **build first, l
 | **DSPy** | Declarative LM programs | Open Source | [dspy.ai](https://dspy.ai) |
 | **OpenClaw** | Open-source AI agent OS | Open Source | [github.com/pspdfkit-labs/openclaw](https://github.com/pspdfkit-labs/openclaw) |
 
+## 🧪 AI Testing & QA
+
+| Tool | What it does | Pricing | Link |
+|------|-------------|---------|------|
+| **Agent QA** | Natural-language web and mobile regression testing with persistent test memory | Free package; provider costs may apply | [github.com/vostride/agent-qa](https://github.com/vostride/agent-qa) |
+
 ## 📚 Learning + Building
 
 | Tool | What it does | Pricing | Link |
